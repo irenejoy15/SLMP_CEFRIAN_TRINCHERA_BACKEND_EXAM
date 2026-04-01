@@ -1,7 +1,7 @@
 <h1>BACKEND EXAM</h1>
 <br>
 <h3>1st Step: See the Typicode.com</h3>
-<p>- Created by adding reposiory on github and access via url https://my-json-server.typicode.com/irenejoy15/slmp_json/posts</p>
+<p>- Created by adding repository on github and access via url https://my-json-server.typicode.com/irenejoy15/slmp_json/posts</p>
 <br>
 
 <h3>2nd Step: Clone Code Via Github and copy to xampp or other php local web server and create database to local server</h3>

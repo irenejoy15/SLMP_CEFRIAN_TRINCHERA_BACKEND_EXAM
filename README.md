@@ -85,4 +85,15 @@
     </pre>  
 </p>
 
+<h3>OTHER ROUTES</h3>
+<p>- See all post using Bruno or Postman - GET</p>
+<p>
+    - LIST ALL USERS - http://localhost/slmp_backend_exam/public/api/users?search&pagesize=10&page=1
+    <br>
+    - SHOW USER - http://localhost/slmp_backend_exam/public/api/user/1
+    <br>
+    - UPDATE USER - http://localhost/slmp_backend_exam/public/api/update-user
+</p>
+
+
 

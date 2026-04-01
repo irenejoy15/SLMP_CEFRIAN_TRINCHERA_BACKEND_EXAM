@@ -1,8 +1,11 @@
 <h1>BACKEND EXAM</h1>
 <br>
-<h3>1st Step: See the Typicode.com</h3>
+<h3>1st Step: See the Typicode.com and Import Json for API Testing</h3>
 <p>- Created by adding repository on github and access via url https://my-json-server.typicode.com/irenejoy15/slmp_json/posts</p>
 <br>
+<p>- Download SLMP.json from https://drive.google.com/drive/u/1/folders/1jTSABrfCTi4-RRucr54-ZaJjLc07ZjTm</p>
+<br>
+<p>- Import JSON to POSTMAN</p>
 
 <h3>2nd Step: Clone Code Via Github and copy to xampp or other php local web server and create database to local server</h3>
 <p>- Created by adding reposiory on github and access via url https://my-json-server.typicode.com/irenejoy15/slmp_json/posts</p>

@@ -1,59 +1,88 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<h1>BACKEND EXAM</h1>
+<br>
+<h3>1st Step: See the Typicode.com</h3>
+<p>- Created by adding reposiory on github and access via url https://my-json-server.typicode.com/irenejoy15/slmp_json/posts</p>
+<br>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+<h3>2nd Step: Clone Code Via Github and copy to xampp or other php local web server and create database to local server</h3>
+<p>- Created by adding reposiory on github and access via url https://my-json-server.typicode.com/irenejoy15/slmp_json/posts</p>
+<p>- Copy Clone to your directory and change env file connection</p>
+<p>- Migrate your database using php artisan migrate</p>
+
+<h3>Third Step: Register User </h3>
+<p>- Register a user using Bruno or Postman - POST</p>
+<p>- URL: http://localhost/slmp_backend_exam/public/api/create-user 
+    <br>
+    - body: JSON
+    <br>
+    <pre>
+        {
+            "name":"sample",
+            "email" : "sample@gmail.com",
+            "password": "sample"
+        }
+    </pre>
 </p>
 
-## About Laravel
+<h3>Fourth Step: Login User </h3>
+<p>- Login user using Bruno or Postman - POST</p>
+<p>- URL: http://localhost/slmp_backend_exam/public/api/login
+    <br>
+    - body: JSON in Bruno or Postman
+    <br>
+    <pre>
+        {
+          "email" : "test1@gmail.com",
+          "password": "admin1234"
+        }
+    </pre>
+    - sample response
+    <pre>
+        {
+          "token": "1|MbT5HSxwN6Cn57oP15tNInhYGqiPZD2nkI4f75pI9c259b75",
+          "userId": 1,
+          "name": "sample",
+          "expiresIn": 3600
+        }
+    </pre>    
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<h3>Fifth Step: Create Post </h3>
+<p>- Create a post using Bruno or Postman - POST</p>
+<p>- URL: http://localhost/slmp_backend_exam/public/api/posts
+    <br>
+    - Auth: Choose Bearer Token in Bruno or Postman
+    <br>
+    - Copy token response from login and paste to Bearer field
+    <br>
+    <pre>
+        {
+          "email" : "test1@gmail.com",
+          "password": "admin1234"
+        }
+    </pre>
+    - body: JSON in Bruno or Postman
+    <pre>
+        {
+          "title":"TEST POST"
+        }
+    </pre>    
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<h3>Six Step: Create Post </h3>
+<p>- See all post using Bruno or Postman - GET</p>
+<p>- URL: http://localhost/slmp_backend_exam/public/api/posts
+    <br>
+    - Auth: Choose Bearer Token in Bruno or Postman
+    <br>
+    - Copy token response from login and paste to Bearer field
+    <br>
+    <pre>
+        {
+          "email" : "test1@gmail.com",
+          "password": "admin1234"
+        }
+    </pre>  
+</p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
